@@ -46,5 +46,6 @@ foreach(file ${files})
             100examples/11-20/test13.c
             100examples/11-20/test14.c
             100examples/11-20/test15.c
+            100examples/11-20/test16.c
     )
 endforeach()
